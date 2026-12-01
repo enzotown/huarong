@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c8442c"/><stop offset="1" stop-color="#8f2b1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="22" y="22" width="1156" height="586" rx="28" fill="none" stroke="#e0a437" stroke-width="8"/>
+  <text x="80" y="240" font-size="92" font-weight="bold" fill="#fff7ea">Huarong-pusslet</text>
+  <text x="80" y="320" font-size="40" fill="#f3d9a4">Kinas kluriga nummerpussel</text>
+  <text x="80" y="390" font-size="30" fill="#f3d9a4">Lätt att lära – svårt att sluta</text>
+  <g>
+    <rect x="780" y="105" width="420" height="420" rx="20" fill="#7a2416"/>
+    <g font-size="64" font-weight="bold" text-anchor="middle">
+      <rect x="795" y="120" width="125" height="125" rx="14" fill="#fff7ea"/><text x="857" y="205" fill="#c8442c">1</text>
+      <rect x="930" y="120" width="125" height="125" rx="14" fill="#fff7ea"/><text x="992" y="205" fill="#c8442c">2</text>
+      <rect x="1065" y="120" width="125" height="125" rx="14" fill="#fff7ea"/><text x="1127" y="205" fill="#c8442c">3</text>
+      <rect x="795" y="255" width="125" height="125" rx="14" fill="#fff7ea"/><text x="857" y="340" fill="#c8442c">4</text>
+      <rect x="930" y="255" width="125" height="125" rx="14" fill="#2e7d5b"/><text x="992" y="340" fill="#fff7ea">5</text>
+      <rect x="1065" y="255" width="125" height="125" rx="14" fill="#fff7ea"/><text x="1127" y="340" fill="#c8442c">6</text>
+      <rect x="795" y="390" width="125" height="125" rx="14" fill="#fff7ea"/><text x="857" y="475" fill="#c8442c">7</text>
+      <rect x="930" y="390" width="125" height="125" rx="14" fill="#fff7ea"/><text x="992" y="475" fill="#c8442c">8</text>
+    </g>
+  </g>
+</svg>
